@@ -1,0 +1,102 @@
+﻿{
+  "profile": {
+    "name": "LINA EL BOUDADI",
+    "headline": "Étudiante en ingénierie informatique à l’EMSI et en Master MIAGE IA² – Intelligence Artificielle Appliquée (Université Côte d’Azur).",
+    "objective": "À la recherche d’un stage de fin d’études (6 mois, dès février 2026) en Intelligence Artificielle, DevOps ou Développement Full-Stack. Passionnée par l’innovation technologique, je souhaite mettre à profit mes compétences en IA, développement web/mobile et automatisation pour contribuer à un projet performant et innovant.",
+    "contact": {
+      "phone": "+212 674-550877",
+      "email": "elboudadilina2@gmail.com",
+      "location": "Casablanca, Maroc",
+      "portfolio": "https://elboudadilina.netlify.app/",
+      "linkedin": "https://www.linkedin.com/in/lina-elboudadi"
+    },
+    "experience": [
+      {
+        "title": "Développeuse Full-Stack MERN",
+        "type": "Stage - Marsa Maroc",
+        "location": "Morocco, Casablanca",
+        "dates": "Juillet 2025 – Septembre 2025",
+        "details": [
+          "Développement d’une application web de gestion portuaire (prestations, pesées, tickets douaniers).",
+          "Stack : MERN (MongoDB, Express.js, React, Node.js), JWT pour la sécurité, Azure + GitHub Actions pour le déploiement CI/CD.",
+          "Intégration d’un module d’IA (YOLOv8) pour la reconnaissance automatique des plaques d’immatriculation.",
+          "Réalisation de tests unitaires, fonctionnels et d’intégration pour assurer robustesse et conformité."
+        ]
+      },
+      {
+        "title": "Développeuse Full-Stack PHP",
+        "type": "Stage - SADAS Assurances",
+        "location": "Morocco, Casablanca",
+        "dates": "Juillet 2024 – Septembre 2024",
+        "details": [
+          "Développement d'un outil de simulation de devis d'assurance pour la gestion de flotte, avec système de gestion des clients via plateforme interne sécurisée.",
+          "Intégration backend PHP/MySQL pour la gestion des données et JavaScript pour mises à jour temps réel; génération de rapports PDF avec FPDF.",
+          "Mise en place d’un système de gestion des clients via une plateforme interne sécurisée."
+        ]
+      }
+    ],
+    "skills": {
+      "languages": ["C", "C++", "Java", "Python", "PHP", "JavaScript", "Kotlin"],
+      "web_mobile": ["React.js", "React Native", "Node.js", "Express.js", "Vite", "Android Studio", "Firebase", "Flutter"],
+      "frameworks": ["Symfony", "Django", "Flask"],
+      "databases": ["MongoDB", "MySQL", "Oracle", "J2EE", "Angular", "Supabase"],
+      "systems": ["Linux", "Windows"],
+      "ui_ux": ["Figma", "Webflow", "Canva"],
+      "cloud_devops": [
+        "Git/GitHub",
+        "GitHub Actions (CI/CD)",
+        "Azure",
+        "Docker"
+      ],
+      "ai_data": ["Machine Learning", "Deep Learning", "YOLOv8 (OCR)", "Pandas", "NumPy", "prompt engineering", "RAG", "Fine Tuning", "Agentic AI"],
+      "methodologies": ["Agile/Scrum", "DevOps", "ERP"],
+      "other": ["Marketing digital", "entrepreneuriat & management"]
+    },
+    "projects": [
+      "Site web de bibliothèque en ligne (Python/Django)",
+      "Projet MindFlow – Application mobile de bien-être assistée par IA (PFA)",
+      "Gestion de réservation de billets de cinéma en Java",
+      "Gestion des sauvegardes automatiques en Bash sur Linux",
+      "Implémentation de l'algorithme de Ford-Bellman en Java",
+      "Thèse : Navigating the Ethical Landscape of Generative AI"
+    ],
+    "education": [
+      {
+        "program": "Cycle d’ingénierie en Informatique et Réseaux – Spécialisation Intelligence Artificielle (5ᵉ année en cours)",
+        "institution": "EMSI – École Marocaine des Sciences de l’Ingénieur",
+        "years": "2025 - En cours"
+      },
+      {
+        "program": "Master MIAGE IA² – Intelligence Artificielle Appliquée (en cours)",
+        "institution": "Double diplomation EMSI – Université Côte d’Azur (Sophia Antipolis)",
+        "years": "2025 - En cours"
+      },
+      {
+        "program": "Classe préparatoire intégrée – Filière ingénierie",
+        "institution": "EMSI – École Marocaine des Sciences de l’Ingénieur",
+        "years": "2021 - 2023"
+      },
+      {
+        "program": "Baccalauréat en Sciences de la Vie et de la Terre (BIOF)",
+        "institution": "Groupe Scolaire le Cèdre",
+        "years": "2021"
+      }
+    ],
+    "languages": [
+      "Anglais : Niveau intermédiaire avancé",
+      "Français : Niveau intermédiaire",
+      "Arabe : Langue maternelle"
+    ],
+    "interests": [
+      "Sports et activités physiques",
+      "Arts et créativité (artiste numérique)",
+      "Lecture et écriture",
+      "Musique et spectacles"
+    ],
+    "engagements": [
+      "Déléguée de classe (5 ans) : Responsable de la communication entre les étudiants et l’administration.",
+      "Ambassadrice de l’EMSI : Représentation de l’école lors d’événements et promotion de ses valeurs.",
+      "Product Designer – SLTverse : Conception d’expériences digitales immersives et collaboratives."
+    ]
+  }
+}
